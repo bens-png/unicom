@@ -1,0 +1,49 @@
+/* src/assets/css/settings.css */
+.settings-page {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #f7f9fc;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  body.dark-mode .settings-page {
+    background: #4a4a4d;
+    color: #e0e0e0;
+  }
+  
+  .settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  body.dark-mode .form-group label {
+    color: #e0e0e0;
+  }
+  
+  .form-group input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .message {
+    margin-top: 10px;
+    color: #333;
+    font-size: 0.9rem;
+  }
